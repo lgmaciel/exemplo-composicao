@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<head>
+    <script src="htmx.min.js"></script>
+</head>
+
+<body>
+<template   hx-get="templates/cabecalho.html"
+            hx-target="#cabecalho"
+            hx-trigger="load">
+</template>
+<template hx-get="templates/rodape.html" hx-target="#rodape" hx-trigger="load"></template>
+<template hx-get="templates/produto.html" hx-target="#prod-a" hx-trigger="load"></template>
+<template hx-get="templates/produto.html" hx-target="#prod-b" hx-trigger="load"></template>
+
+<!--Layout da página-->
+<div id="cabecalho">
+    <!--aqui vai o conteúdo do *template* do cabeçalho-->
+</div>
+
+<!--Tabela de produtos-->
+<h2>Lista de Produtos</h2>
+<table border="1" style="width: 100%;">
+    <tr>
+        <td id="prod-a">Produto A</td>
+        <td id="prod-b">Produto B</td>
+    </tr>
+</table>
+
+<div id="rodape">
+    <!--aqui vai o conteúdo do *template* do rodapé-->
+</div>
+
+</body>
